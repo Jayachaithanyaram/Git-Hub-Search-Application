@@ -1,16 +1,119 @@
-# React + Vite
+# 🚀 GitHub Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive GitHub User Search application built using **React**, **Vite**, and **Axios**. This application allows users to search for any GitHub profile and instantly view detailed public information using the GitHub REST API.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Features
 
-## React Compiler
+- 🔍 Search any GitHub username
+- 👤 View user profile information
+- 🖼️ Display profile avatar
+- 📄 View bio, company, location, and website
+- 👥 Followers & Following count
+- 📦 Public repositories count
+- 🔗 Direct link to GitHub profile
+- ⚡ Fast API requests with Axios
+- 📱 Fully Responsive UI
+- 🎨 Modern GitHub-inspired design
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- JavaScript (ES6+)
+- Axios
+- React Router
+- CSS3
+- GitHub REST API
+
+---
+
+## 📂 Project Structure
+
+```
+src
+│
+├── Github
+│   ├── GithubHome.jsx
+│   ├── Search.jsx
+│   ├── UserCard.jsx
+│   ├── service.js
+│   └── GithubHome.css
+│
+├── App.jsx
+└── main.jsx
+```
+
+---
+
+## 🚀 Installation
+
+Clone the repository
+
+```bash
+git clone https://github.com/yourusername/github-search-application.git
+```
+
+Go inside the project
+
+```bash
+cd github-search-application
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+npm run dev
+```
+
+---
+
+## 🌐 Live Demo
+
+👉 https://your-vercel-link.vercel.app
+
+---
+
+## 📸 Screenshots
+
+(Add screenshots here)
+
+---
+
+## 🔮 Future Improvements
+
+- Repository List
+- Recent Search History
+- Dark / Light Mode
+- Repository Language Charts
+- GitHub Contribution Graph
+- Favorite Users
+- Loading Skeleton
+- Better Error Handling
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Feel free to fork this repository and submit a pull request.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+### 👨‍💻 Developed by
+
+**Jaya Chaithanya Ram**
