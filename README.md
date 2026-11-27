@@ -54,7 +54,7 @@ src
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/github-search-application.git
+git clone https://github.com/jayachaithanyaram/github-search-application.git
 ```
 
 Go inside the project
@@ -80,12 +80,6 @@ npm run dev
 ## 🌐 Live Demo
 
 👉 https://your-vercel-link.vercel.app
-
----
-
-## 📸 Screenshots
-
-(Add screenshots here)
 
 ---
 
